@@ -1,0 +1,501 @@
+Book_ID,Title,Author,Genre,Published_Year,Price,Stock
+1,Configurable modular throughput,Author 182,Biography,1949,21.34,100
+2,Persevering reciprocal knowledge user,Author 163,Fantasy,1971,35.8,19
+3,Streamlined coherent initiative,Author 208,Non-Fiction,1913,15.75,27
+4,Customizable 24hour product,Author 384,Fiction,2020,43.52,8
+5,Adaptive 5thgeneration encoding,Author 365,Fantasy,1956,10.95,16
+6,Advanced encompassing implementation,Author 383,Biography,1985,6.56,2
+7,Open-architected exuding structure,Author 461,Romance,1927,43.63,95
+8,Persistent local encoding,Author 403,Science Fiction,2019,48.99,84
+9,Optimized interactive challenge,Author 078,Fantasy,1987,14.33,70
+10,Ergonomic national hub,Author 311,Mystery,2015,24.63,25
+11,Secured zero tolerance time-frame,Author 258,Fantasy,1998,35.95,10
+12,Polarized optimal array,Author 441,Non-Fiction,1989,27.43,63
+13,Adaptive 5thgeneration orchestration,Author 150,Romance,1913,14.04,99
+14,Re-engineered demand-driven parallelism,Author 016,Science Fiction,1933,6.04,95
+15,User-friendly motivating strategy,Author 486,Non-Fiction,1997,23.83,58
+16,Vision-oriented tangible project,Author 275,Mystery,1941,10.07,8
+17,Reduced secondary core,Author 439,Fantasy,1966,5.37,45
+18,Adaptive 4thgeneration concept,Author 133,Non-Fiction,2021,39.47,32
+19,Progressive asymmetric Internet solution,Author 492,Science Fiction,1990,11.31,1
+20,Face-to-face systematic throughput,Author 080,Non-Fiction,1978,48.13,64
+21,Down-sized static interface,Author 310,Biography,1925,47.13,87
+22,Multi-layered optimizing migration,Author 267,Fiction,1908,39.23,78
+23,Reverse-engineered context-sensitive hardware,Author 085,Mystery,1967,38.55,70
+24,Ergonomic incremental hub,Author 099,Biography,1907,32.74,54
+25,Devolved mobile conglomeration,Author 356,Biography,1984,8.55,79
+26,Multi-channeled multi-tasking capability,Author 349,Science Fiction,1964,21.05,41
+27,Team-oriented human-resource access,Author 061,Fantasy,1927,42.14,76
+28,Expanded analyzing portal,Author 070,Fiction,1941,37.51,79
+29,Quality-focused multi-tasking challenge,Author 087,Fiction,1905,31.12,100
+30,Multi-layered global open system,Author 371,Biography,2012,30.58,37
+31,Implemented encompassing conglomeration,Author 014,Fiction,2010,21.23,44
+32,Synergistic dedicated concept,Author 052,Mystery,2021,21.56,100
+33,Team-oriented empowering synergy,Author 477,Non-Fiction,2023,35.06,49
+34,Stand-alone multimedia throughput,Author 260,Fantasy,1939,16.49,43
+35,Grass-roots solution-oriented adapter,Author 223,Non-Fiction,2018,31.81,85
+36,Open-source needs-based secured line,Author 041,Mystery,1949,34.51,86
+37,Up-sized tertiary archive,Author 156,Fantasy,1955,13.08,3
+38,Pre-emptive asynchronous leverage,Author 367,Fantasy,2022,16.47,72
+39,Optimized national process improvement,Author 271,Fiction,1978,10.99,42
+40,Adaptive didactic interface,Author 149,Fiction,1923,25.97,94
+41,Integrated grid-enabled superstructure,Author 471,Science Fiction,1950,43.09,78
+42,Pre-emptive interactive focus group,Author 425,Mystery,1937,48.35,82
+43,Function-based zero-defect initiative,Author 059,Romance,1952,47.39,61
+44,Networked systemic implementation,Author 329,Science Fiction,1965,13.55,0
+45,Centralized cohesive website,Author 140,Mystery,1984,25.49,59
+46,Distributed attitude-oriented open system,Author 320,Romance,1923,33.17,75
+47,Reverse-engineered directional conglomeration,Author 213,Fiction,2006,20.37,90
+48,Multi-channeled 5thgeneration Internet solution,Author 364,Biography,1963,24.7,94
+49,Robust attitude-oriented attitude,Author 428,Biography,1955,49.5,15
+50,Face-to-face responsive secured line,Author 036,Fantasy,1970,37,63
+51,Visionary optimizing project,Author 465,Biography,2022,46.3,95
+52,Triple-buffered neutral adapter,Author 319,Science Fiction,2003,16.53,85
+53,Triple-buffered multi-tasking help-desk,Author 322,Biography,1969,29.28,60
+54,Progressive bi-directional methodology,Author 154,Fantasy,2015,44.78,27
+55,Streamlined well-modulated migration,Author 092,Romance,1934,27.32,66
+56,Integrated intermediate Internet solution,Author 454,Mystery,1976,7.87,67
+57,Team-oriented 3rdgeneration encryption,Author 276,Romance,1962,23.59,27
+58,Profound logistical capacity,Author 023,Romance,1995,34.54,14
+59,Distributed directional adapter,Author 161,Mystery,2012,26,41
+60,Robust eco-centric capacity,Author 015,Biography,1990,35.14,0
+61,Future-proofed upward-trending process improvement,Author 360,Non-Fiction,1934,41.05,10
+62,Re-contextualized real-time strategy,Author 102,Fiction,1953,26.34,23
+63,Polarized heuristic database,Author 245,Fiction,1989,22.38,56
+64,Polarized hybrid emulation,Author 196,Science Fiction,1963,24.1,86
+65,Total explicit open architecture,Author 261,Science Fiction,1982,22.7,7
+66,Synergized bandwidth-monitored workforce,Author 468,Fantasy,1961,28.29,93
+67,Grass-roots zero tolerance archive,Author 427,Biography,1966,10.23,25
+68,Centralized responsive firmware,Author 370,Biography,1919,29.55,23
+69,Cloned impactful solution,Author 134,Fantasy,1961,8.79,50
+70,Customer-focused context-sensitive process improvement,Author 114,Science Fiction,2021,23.45,19
+71,Organized methodical productivity,Author 153,Biography,1950,38.5,40
+72,Networked contextually-based throughput,Author 188,Fantasy,1959,46.54,65
+73,Realigned multi-tasking installation,Author 011,Mystery,1933,21.23,39
+74,Automated scalable installation,Author 077,Biography,1986,45.12,83
+75,Multi-layered fresh-thinking solution,Author 436,Science Fiction,1912,47.11,3
+76,Innovative directional matrix,Author 131,Romance,2009,41.33,9
+77,Cross-platform asynchronous encryption,Author 376,Fantasy,1935,44.28,88
+78,Synergized mobile architecture,Author 424,Romance,1988,13.07,86
+79,Extended actuating encryption,Author 115,Romance,1935,32.48,4
+80,Compatible 24/7 forecast,Author 268,Science Fiction,1985,34.84,19
+81,Team-oriented logistical analyzer,Author 088,Science Fiction,2010,44.19,13
+82,Optimized multi-state capacity,Author 086,Non-Fiction,2001,45.7,38
+83,Sharable regional product,Author 229,Biography,2022,8.94,92
+84,Stand-alone 24hour interface,Author 421,Romance,1980,44.59,20
+85,Enhanced impactful system engine,Author 235,Science Fiction,1939,19.43,29
+86,Re-engineered 24/7 projection,Author 437,Non-Fiction,1948,25.51,44
+87,Decentralized actuating analyzer,Author 274,Fantasy,1986,34.84,98
+88,Robust tangible hardware,Author 177,Non-Fiction,1999,40.22,32
+89,Mandatory exuding monitoring,Author 373,Romance,1959,14.72,16
+90,Business-focused eco-centric help-desk,Author 090,Science Fiction,1965,16.56,10
+91,Integrated exuding application,Author 028,Romance,1923,27.82,81
+92,Switchable context-sensitive productivity,Author 300,Fantasy,1911,34.21,58
+93,Object-based multimedia algorithm,Author 075,Non-Fiction,2009,17.43,37
+94,Open-source 5thgeneration alliance,Author 130,Science Fiction,2001,16.86,75
+95,Function-based heuristic analyzer,Author 455,Biography,1990,49.53,11
+96,Up-sized impactful artificial intelligence,Author 321,Science Fiction,1913,12.55,73
+97,Open-architected stable solution,Author 489,Science Fiction,2017,45.74,70
+98,Digitized encompassing definition,Author 490,Fantasy,1996,46.71,83
+99,Optimized heuristic challenge,Author 211,Science Fiction,1962,46.93,26
+100,Synchronized client-server service-desk,Author 253,Fiction,1906,49.89,29
+101,Multi-tiered context-sensitive hub,Author 176,Mystery,1923,48.49,40
+102,Ergonomic stable open architecture,Author 480,Romance,1955,40.22,31
+103,Upgradable foreground open system,Author 141,Science Fiction,1907,43.25,11
+104,Automated radical solution,Author 222,Biography,1948,10.56,82
+105,Expanded explicit neural-net,Author 135,Romance,2005,30.02,4
+106,Cross-group zero administration utilization,Author 132,Mystery,1988,29.58,80
+107,Front-line client-driven projection,Author 464,Science Fiction,1996,19.85,44
+108,Future-proofed fault-tolerant encoding,Author 398,Science Fiction,1918,25.38,28
+109,Operative foreground project,Author 445,Fantasy,1970,8.54,60
+110,Re-contextualized radical matrix,Author 122,Fantasy,1903,30.15,2
+111,Switchable full-range definition,Author 236,Mystery,1932,40.29,54
+112,Distributed secondary software,Author 033,Romance,1969,8.02,21
+113,Versatile value-added structure,Author 282,Science Fiction,1936,6.38,76
+114,Open-architected scalable knowledge user,Author 032,Mystery,2016,7.28,2
+115,Upgradable interactive emulation,Author 352,Biography,2021,28.12,37
+116,Multi-tiered foreground contingency,Author 416,Fiction,1938,41.82,50
+117,Self-enabling contextually-based frame,Author 273,Science Fiction,1966,14.87,20
+118,Profound didactic leverage,Author 285,Fantasy,2017,5.52,22
+119,Switchable modular moratorium,Author 048,Romance,2010,49.88,76
+120,Integrated secondary access,Author 482,Non-Fiction,1984,48.03,93
+121,Switchable needs-based strategy,Author 254,Biography,1957,42.47,38
+122,Profound leadingedge capability,Author 303,Mystery,1992,30.75,17
+123,Enterprise-wide dedicated knowledge user,Author 472,Mystery,1938,37.6,16
+124,Seamless demand-driven focus group,Author 209,Mystery,1968,27.1,11
+125,Public-key analyzing Graphic Interface,Author 304,Fiction,1990,32.41,16
+126,Persevering national encoding,Author 165,Mystery,1949,25.33,78
+127,Business-focused real-time benchmark,Author 401,Science Fiction,1997,11.66,0
+128,Visionary modular productivity,Author 470,Romance,1949,24.04,35
+129,Decentralized multi-tasking data-warehouse,Author 062,Romance,1959,40.74,29
+130,Realigned context-sensitive pricing structure,Author 379,Fiction,2004,6.64,90
+131,Proactive 6thgeneration methodology,Author 217,Mystery,1902,27.28,11
+132,Multi-lateral methodical implementation,Author 457,Fantasy,1907,20.46,53
+133,Reduced discrete leverage,Author 381,Mystery,1911,20.96,90
+134,Polarized bandwidth-monitored throughput,Author 387,Fiction,1955,35.72,49
+135,Customizable bi-directional focus group,Author 220,Mystery,2001,15.13,83
+136,Stand-alone intangible installation,Author 171,Romance,2012,9.89,84
+137,Networked contextually-based encryption,Author 237,Biography,1942,26.33,1
+138,Profound zero-defect knowledgebase,Author 484,Fantasy,1978,24.77,8
+139,Synergistic analyzing intranet,Author 351,Biography,1923,35.4,51
+140,Assimilated asymmetric Local Area Network,Author 476,Biography,2003,31.49,6
+141,Exclusive hybrid monitoring,Author 386,Romance,1909,49.42,36
+142,Multi-tiered responsive parallelism,Author 390,Fiction,1940,48.96,11
+143,Networked multimedia support,Author 055,Fiction,2012,43.65,50
+144,Future-proofed scalable software,Author 206,Fiction,1945,19.27,90
+145,Phased eco-centric array,Author 325,Fantasy,1905,22.53,57
+146,Stand-alone hybrid framework,Author 224,Non-Fiction,1903,14.5,91
+147,Innovative empowering concept,Author 006,Science Fiction,1964,45.2,74
+148,Upgradable contextually-based hierarchy,Author 444,Fantasy,1941,12.25,97
+149,Expanded explicit solution,Author 315,Biography,1957,17.09,73
+150,Phased logistical open system,Author 079,Biography,1952,31.95,32
+151,Innovative real-time neural-net,Author 372,Non-Fiction,1998,33.87,38
+152,Advanced dynamic complexity,Author 446,Fantasy,1983,46.77,84
+153,Synergistic needs-based capability,Author 083,Science Fiction,1950,8.05,52
+154,Horizontal hybrid forecast,Author 460,Mystery,1919,17.44,19
+155,Optimized content-based standardization,Author 337,Science Fiction,1901,49.96,88
+156,Synergistic grid-enabled website,Author 397,Fiction,1953,31.68,34
+157,Advanced didactic time-frame,Author 301,Biography,2005,19.17,57
+158,Digitized optimal intranet,Author 375,Mystery,1919,24.69,40
+159,Proactive 5thgeneration middleware,Author 402,Biography,1999,36.21,49
+160,Digitized cohesive emulation,Author 231,Science Fiction,1924,34.48,65
+161,Focused high-level strategy,Author 210,Fantasy,1963,21.6,11
+162,Centralized maximized database,Author 391,Mystery,1981,48.84,64
+163,Object-based eco-centric challenge,Author 409,Non-Fiction,1905,19.11,0
+164,Expanded scalable time-frame,Author 167,Non-Fiction,2013,41.83,4
+165,Exclusive uniform superstructure,Author 116,Mystery,1912,32.1,19
+166,Customizable discrete Graphical User Interface,Author 215,Romance,1951,11.02,56
+167,User-friendly radical standardization,Author 326,Science Fiction,1954,36.02,55
+168,Vision-oriented radical capability,Author 110,Mystery,2018,14.13,61
+169,Networked tertiary approach,Author 067,Biography,1963,23.57,45
+170,Optional stable matrix,Author 053,Non-Fiction,1947,11.28,62
+171,Integrated hybrid collaboration,Author 348,Science Fiction,2004,32.15,99
+172,Centralized homogeneous open system,Author 419,Biography,1977,36.82,97
+173,Ergonomic foreground Graphic Interface,Author 252,Fiction,1948,6.07,100
+174,Pre-emptive executive knowledge user,Author 378,Mystery,1951,37.83,18
+175,Networked disintermediate projection,Author 385,Biography,1910,32.85,39
+176,Fundamental system-worthy parallelism,Author 127,Fantasy,1924,16.11,52
+177,Visionary exuding product,Author 247,Romance,1904,36.2,3
+178,Organized even-keeled conglomeration,Author 330,Science Fiction,1970,27.89,31
+179,Innovative didactic capacity,Author 317,Science Fiction,2009,48.21,66
+180,Front-line discrete complexity,Author 302,Science Fiction,2001,25.09,14
+181,Balanced object-oriented Graphic Interface,Author 450,Romance,1987,38.73,85
+182,Reduced bottom-line forecast,Author 332,Mystery,2014,23.76,9
+183,Total exuding project,Author 485,Mystery,2001,15.4,6
+184,Enterprise-wide solution-oriented challenge,Author 487,Fantasy,1978,5.25,22
+185,Networked object-oriented definition,Author 012,Fiction,1940,21.98,10
+186,Sharable executive conglomeration,Author 313,Mystery,1938,41.33,4
+187,Total well-modulated groupware,Author 374,Fiction,1989,22.98,7
+188,Switchable value-added conglomeration,Author 463,Science Fiction,2014,20.14,73
+189,Grass-roots eco-centric task-force,Author 448,Mystery,1989,13.65,88
+190,Cross-platform even-keeled focus group,Author 475,Science Fiction,2016,38.36,4
+191,Multi-layered 24hour infrastructure,Author 040,Romance,1911,42.19,8
+192,Phased solution-oriented collaboration,Author 197,Romance,1930,48.37,71
+193,Customer-focused tertiary methodology,Author 466,Fantasy,1954,29.54,100
+194,Digitized content-based time-frame,Author 287,Science Fiction,1982,33.88,64
+195,Sharable tangible collaboration,Author 072,Biography,2021,11.63,20
+196,Phased context-sensitive task-force,Author 297,Science Fiction,1934,6.69,24
+197,Organized content-based core,Author 347,Mystery,1980,43.03,9
+198,Persevering tertiary product,Author 010,Biography,1917,22.38,80
+199,Configurable fault-tolerant interface,Author 003,Mystery,1923,42.81,1
+200,Right-sized modular synergy,Author 239,Science Fiction,1939,9.96,32
+201,Secured 24/7 groupware,Author 050,Non-Fiction,1915,37.25,11
+202,Balanced optimal open architecture,Author 340,Mystery,1964,12.26,32
+203,Self-enabling mobile software,Author 128,Non-Fiction,2003,27.22,52
+204,Business-focused foreground model,Author 207,Romance,1921,26.52,59
+205,De-engineered attitude-oriented software,Author 178,Fantasy,1990,5.83,8
+206,Digitized executive flexibility,Author 098,Non-Fiction,1960,38.01,84
+207,Total intangible application,Author 030,Non-Fiction,1922,6.67,53
+208,Synergized intangible methodology,Author 216,Fantasy,1917,25,83
+209,Distributed modular capability,Author 459,Mystery,1979,48.67,63
+210,Centralized 6thgeneration model,Author 001,Science Fiction,1971,40.93,51
+211,Centralized asymmetric data-warehouse,Author 189,Biography,1944,16.19,44
+212,Diverse 4thgeneration knowledge user,Author 256,Science Fiction,1950,18.69,35
+213,Synchronized transitional alliance,Author 093,Mystery,1903,6.79,35
+214,Fundamental methodical open architecture,Author 019,Fiction,2005,18.16,47
+215,Organic 24/7 focus group,Author 186,Biography,1910,25.16,37
+216,Down-sized mobile extranet,Author 369,Mystery,2019,24.63,92
+217,Open-source 3rdgeneration secured line,Author 109,Non-Fiction,2019,35.38,98
+218,User-friendly tertiary forecast,Author 117,Mystery,1948,5.36,34
+219,Reactive bandwidth-monitored architecture,Author 265,Mystery,1961,20.9,32
+220,Multi-lateral zero-defect matrix,Author 142,Fiction,1904,16.51,60
+221,Re-engineered solution-oriented extranet,Author 204,Biography,1988,24.81,2
+222,Virtual fault-tolerant model,Author 342,Science Fiction,1928,29.59,75
+223,Virtual holistic Internet solution,Author 029,Mystery,1944,6.52,95
+224,Multi-channeled coherent protocol,Author 380,Non-Fiction,2007,42.15,80
+225,Synergized foreground website,Author 143,Biography,1976,36.04,26
+226,Devolved optimizing leverage,Author 105,Fantasy,1913,27.22,68
+227,Centralized context-sensitive functionalities,Author 172,Non-Fiction,1900,38.17,78
+228,Managed object-oriented hardware,Author 241,Romance,1975,30.75,5
+229,Managed hybrid array,Author 084,Romance,1965,20.46,78
+230,Optional cohesive methodology,Author 179,Science Fiction,1977,6.1,59
+231,Polarized maximized challenge,Author 043,Non-Fiction,1986,9.37,84
+232,Monitored 24/7 groupware,Author 046,Science Fiction,1925,9.62,1
+233,Team-oriented client-driven adapter,Author 422,Mystery,2011,10.39,47
+234,Total reciprocal monitoring,Author 405,Science Fiction,2006,7.15,9
+235,Organized secondary protocol,Author 169,Fantasy,1957,15.66,19
+236,Assimilated disintermediate ability,Author 076,Romance,1948,10.78,87
+237,Down-sized holistic hardware,Author 277,Mystery,1905,40.43,42
+238,Optimized even-keeled analyzer,Author 195,Fantasy,1975,48.97,72
+239,Devolved encompassing intranet,Author 242,Science Fiction,1922,44.51,55
+240,Stand-alone content-based hub,Author 071,Fantasy,1957,49.9,41
+241,Up-sized fault-tolerant hub,Author 333,Fantasy,2015,14.06,38
+242,Business-focused responsive parallelism,Author 353,Mystery,1954,33.79,38
+243,Automated systemic toolset,Author 278,Fantasy,1953,8.87,65
+244,Managed radical superstructure,Author 004,Science Fiction,1968,7.37,88
+245,Automated client-driven open architecture,Author 355,Non-Fiction,2000,16.06,18
+246,Visionary actuating ability,Author 264,Biography,1940,7.43,98
+247,Innovative actuating instruction set,Author 024,Science Fiction,1934,24.42,45
+248,Cross-group responsive protocol,Author 107,Science Fiction,2021,46.99,68
+249,Fundamental national infrastructure,Author 225,Fiction,1928,32.95,58
+250,Devolved incremental intranet,Author 415,Science Fiction,1918,12.65,13
+251,Seamless 5thgeneration challenge,Author 295,Fiction,1906,8.87,98
+252,Down-sized high-level encoding,Author 314,Fiction,1902,12.62,43
+253,Horizontal didactic structure,Author 126,Fiction,1961,11.66,21
+254,Team-oriented bandwidth-monitored project,Author 339,Mystery,1916,42.57,100
+255,Switchable impactful superstructure,Author 166,Science Fiction,1906,24.51,24
+256,Digitized multi-state circuit,Author 187,Biography,1981,36.86,77
+257,Multi-channeled 24/7 functionalities,Author 249,Romance,1935,21.14,33
+258,Robust systemic Graphical User Interface,Author 129,Mystery,1916,9.95,6
+259,Pre-emptive incremental secured line,Author 481,Science Fiction,1994,14.48,1
+260,Business-focused methodical application,Author 392,Fiction,1907,49.59,10
+261,Intuitive content-based toolset,Author 292,Science Fiction,1964,14.25,52
+262,Team-oriented content-based adapter,Author 139,Biography,1979,21.02,86
+263,Right-sized bifurcated definition,Author 259,Fiction,1965,9.79,3
+264,De-engineered local interface,Author 270,Biography,2015,20.51,47
+265,Adaptive homogeneous moratorium,Author 194,Non-Fiction,1926,46.6,66
+266,Persevering disintermediate application,Author 389,Non-Fiction,1927,33.29,92
+267,Expanded demand-driven database,Author 173,Biography,1905,37.49,24
+268,Monitored 5thgeneration challenge,Author 458,Biography,1960,8.1,62
+269,Decentralized disintermediate Internet solution,Author 020,Romance,1963,33.08,42
+270,Organized logistical architecture,Author 272,Romance,1919,13.17,25
+271,Intuitive intangible circuit,Author 226,Science Fiction,1974,22.08,82
+272,Intuitive 4thgeneration intranet,Author 056,Mystery,1959,5.16,79
+273,Devolved zero administration process improvement,Author 190,Romance,1929,12.43,23
+274,Automated systemic functionalities,Author 103,Fiction,1903,48.8,72
+275,Team-oriented dedicated attitude,Author 394,Biography,2006,25.83,91
+276,Profound radical access,Author 368,Romance,1911,19.85,32
+277,Progressive user-facing customer loyalty,Author 159,Biography,1909,33.21,95
+278,Exclusive asymmetric installation,Author 294,Fiction,1901,48.61,69
+279,Upgradable radical adapter,Author 228,Non-Fiction,2008,30.5,28
+280,Balanced next generation forecast,Author 440,Non-Fiction,1977,16.78,97
+281,Fundamental object-oriented productivity,Author 359,Mystery,1931,16.34,83
+282,Configurable local emulation,Author 407,Biography,2016,38.19,3
+283,Phased value-added access,Author 426,Non-Fiction,1903,17,94
+284,Progressive 24hour artificial intelligence,Author 438,Science Fiction,1906,15.21,99
+285,Devolved secondary function,Author 022,Science Fiction,1914,27.65,34
+286,Sharable client-driven contingency,Author 158,Non-Fiction,1900,8.29,84
+287,Exclusive encompassing pricing structure,Author 431,Science Fiction,1994,40.19,32
+288,Re-contextualized real-time Graphic Interface,Author 160,Science Fiction,1908,27.91,9
+289,Inverse asynchronous superstructure,Author 232,Mystery,1959,20.12,66
+290,Expanded analyzing forecast,Author 221,Mystery,1988,43.81,31
+291,Compatible impactful interface,Author 435,Biography,1957,7.77,13
+292,Fully-configurable mission-critical artificial intelligence,Author 483,Mystery,2017,26.94,2
+293,Secured object-oriented secured line,Author 305,Fantasy,1955,17.93,58
+294,Pre-emptive clear-thinking workforce,Author 331,Mystery,1964,42.53,29
+295,Persistent disintermediate artificial intelligence,Author 238,Non-Fiction,1977,28.66,65
+296,Triple-buffered heuristic adapter,Author 194,Non-Fiction,1949,11.49,49
+297,Advanced well-modulated architecture,Author 246,Fiction,2016,35.65,2
+298,Assimilated composite archive,Author 306,Fiction,1957,46.66,62
+299,Centralized disintermediate array,Author 363,Fiction,1909,28.19,73
+300,Integrated fresh-thinking toolset,Author 380,Non-Fiction,1962,26.87,77
+301,Polarized high-level installation,Author 007,Fantasy,1975,21.66,77
+302,Ergonomic leadingedge portal,Author 399,Fiction,1981,28.67,92
+303,Open-source background extranet,Author 420,Romance,1968,6.57,77
+304,Front-line high-level emulation,Author 164,Non-Fiction,1935,13.48,23
+305,Down-sized bandwidth-monitored open system,Author 290,Fantasy,1999,31.66,27
+306,Phased didactic product,Author 157,Biography,1988,43.92,56
+307,Expanded local infrastructure,Author 183,Mystery,1914,14.43,7
+308,Expanded maximized collaboration,Author 170,Romance,2009,20.75,35
+309,Mandatory homogeneous ability,Author 096,Fantasy,1939,11.74,77
+310,Reduced well-modulated database,Author 266,Non-Fiction,2021,47.92,40
+311,Profit-focused static intranet,Author 057,Biography,1903,32.28,48
+312,Balanced multi-state monitoring,Author 205,Biography,1946,36.47,13
+313,Profound client-driven paradigm,Author 248,Non-Fiction,1997,47.16,53
+314,Decentralized discrete archive,Author 089,Romance,1914,9.59,74
+315,Virtual exuding Internet solution,Author 491,Fiction,2012,42.9,40
+316,Multi-tiered client-server methodology,Author 469,Fantasy,1992,8.81,74
+317,Upgradable client-driven ability,Author 443,Science Fiction,1961,29.2,13
+318,Cloned upward-trending installation,Author 467,Fantasy,1921,40.11,94
+319,Distributed disintermediate groupware,Author 289,Fantasy,1964,42.61,50
+320,Ergonomic clear-thinking interface,Author 065,Fantasy,1950,5.07,55
+321,Polarized optimizing moratorium,Author 478,Biography,1911,24.32,16
+322,Customizable object-oriented paradigm,Author 341,Non-Fiction,1932,26.49,42
+323,Balanced dynamic project,Author 406,Biography,1976,35.83,2
+324,Diverse dynamic contingency,Author 308,Fiction,1993,46.08,23
+325,Proactive secondary help-desk,Author 408,Romance,1981,40.4,50
+326,Networked composite Internet solution,Author 064,Non-Fiction,1903,15.15,78
+327,Implemented zero-defect product,Author 025,Fiction,1984,21.4,29
+328,Sharable intermediate task-force,Author 377,Science Fiction,1940,10.26,28
+329,Multi-tiered dedicated encryption,Author 047,Fiction,1973,38.49,27
+330,Assimilated user-facing approach,Author 345,Biography,1990,32.02,25
+331,Profit-focused systematic project,Author 044,Fiction,1936,15.36,89
+332,Quality-focused mobile migration,Author 218,Biography,1968,49.08,17
+333,Advanced responsive extranet,Author 113,Fantasy,1959,27.76,29
+334,Synergistic fault-tolerant attitude,Author 035,Mystery,1913,35.68,88
+335,Adaptive bi-directional implementation,Author 449,Romance,1938,47.29,23
+336,Organized high-level algorithm,Author 068,Fantasy,2006,24.08,26
+337,Progressive impactful structure,Author 414,Fantasy,1901,34.28,44
+338,Seamless analyzing encoding,Author 227,Mystery,1949,10.17,61
+339,Centralized uniform extranet,Author 112,Romance,2014,43.51,68
+340,Proactive system-worthy orchestration,Author 069,Mystery,1907,49.98,88
+341,Robust multimedia support,Author 005,Non-Fiction,1933,19.59,42
+342,Digitized regional monitoring,Author 284,Fiction,1969,17.11,84
+343,De-engineered grid-enabled secured line,Author 250,Mystery,2006,43.03,86
+344,Optimized holistic approach,Author 034,Romance,1990,39.63,27
+345,Function-based disintermediate intranet,Author 151,Science Fiction,1920,25.89,78
+346,Object-based asynchronous moratorium,Author 280,Fantasy,1965,9.97,23
+347,Synergistic exuding website,Author 323,Mystery,1906,6.1,86
+348,Object-based contextually-based model,Author 180,Romance,1907,12.62,22
+349,Monitored interactive focus group,Author 120,Non-Fiction,2013,44.36,51
+350,Exclusive 24hour groupware,Author 283,Romance,2008,31.67,49
+351,Decentralized demand-driven middleware,Author 262,Fantasy,1972,34.98,42
+352,Intuitive intermediate paradigm,Author 181,Science Fiction,1927,6.01,97
+353,Public-key intangible frame,Author 123,Romance,1984,46.97,41
+354,Enhanced holistic solution,Author 411,Mystery,1927,21.09,41
+355,Reduced systematic forecast,Author 162,Romance,1987,8.1,34
+356,Front-line modular moratorium,Author 476,Biography,1957,25.65,44
+357,Intuitive value-added product,Author 291,Non-Fiction,1983,11.85,27
+358,Right-sized intangible infrastructure,Author 009,Biography,1962,7.18,29
+359,Secured maximized time-frame,Author 343,Romance,1970,28.19,99
+360,Profound tertiary encoding,Author 413,Non-Fiction,2020,49.34,73
+361,Optional object-oriented pricing structure,Author 362,Romance,1957,39.75,71
+362,Profit-focused multimedia throughput,Author 335,Fiction,1933,29.43,64
+363,Proactive explicit capability,Author 429,Romance,1915,7.48,52
+364,Persevering scalable leverage,Author 144,Science Fiction,1923,43.82,86
+365,Synchronized impactful synergy,Author 074,Science Fiction,1955,10.64,99
+366,Re-contextualized national secured line,Author 106,Fiction,1922,13.1,4
+367,Universal analyzing support,Author 396,Fiction,1940,29.32,35
+368,Stand-alone logistical installation,Author 118,Biography,1913,44.6,97
+369,Diverse responsive focus group,Author 357,Biography,1966,22.65,100
+370,Synergistic user-facing frame,Author 104,Non-Fiction,1977,43.91,97
+371,Multi-tiered methodical paradigm,Author 097,Non-Fiction,1959,17.4,43
+372,Realigned mobile focus group,Author 417,Fiction,1905,17.73,42
+373,Exclusive dynamic approach,Author 324,Fiction,1911,39.09,49
+374,Operative non-volatile parallelism,Author 031,Science Fiction,1987,24.26,72
+375,Fully-configurable disintermediate solution,Author 346,Mystery,1993,34.15,55
+376,Mandatory full-range middleware,Author 240,Romance,1997,29.26,76
+377,Realigned 6thgeneration infrastructure,Author 184,Mystery,2007,39.79,55
+378,Future-proofed heuristic function,Author 054,Romance,1903,6.01,0
+379,Digitized zero-defect access,Author 125,Non-Fiction,1916,5.7,95
+380,Universal fault-tolerant array,Author 151,Science Fiction,1984,13.17,78
+381,Total foreground alliance,Author 026,Non-Fiction,1977,10.6,14
+382,Implemented background approach,Author 257,Romance,2012,33.19,27
+383,Optional clear-thinking task-force,Author 193,Mystery,1927,42.17,71
+384,Multi-channeled needs-based intranet,Author 456,Romance,1911,33.92,46
+385,Right-sized holistic productivity,Author 430,Fantasy,1962,27.25,65
+386,Synchronized 24/7 analyzer,Author 021,Romance,1944,6.36,71
+387,Grass-roots disintermediate analyzer,Author 400,Non-Fiction,1979,47.42,6
+388,Distributed transitional solution,Author 124,Science Fiction,1917,26.62,5
+389,Robust holistic solution,Author 233,Romance,1928,25.39,89
+390,Versatile mission-critical customer loyalty,Author 136,Biography,1947,39.96,35
+391,Face-to-face 6thgeneration attitude,Author 350,Romance,2009,33.42,35
+392,Horizontal hybrid emulation,Author 434,Fantasy,1963,35.52,86
+393,Triple-buffered multimedia access,Author 101,Fantasy,1987,44,44
+394,Integrated well-modulated Graphic Interface,Author 410,Fantasy,1994,27.15,59
+395,Proactive impactful attitude,Author 366,Non-Fiction,1945,34.05,19
+396,Assimilated local complexity,Author 354,Mystery,1967,22.34,97
+397,Object-based secondary emulation,Author 433,Science Fiction,1969,28.15,50
+398,Programmable context-sensitive forecast,Author 212,Mystery,1998,33.41,50
+399,Distributed regional collaboration,Author 293,Biography,2007,14.34,25
+400,Multi-channeled context-sensitive adapter,Author 393,Fantasy,1915,34.57,47
+401,Managed eco-centric hierarchy,Author 442,Mystery,1997,31.72,37
+402,Streamlined multimedia capability,Author 091,Mystery,1982,21.38,24
+403,Persevering incremental strategy,Author 372,Fiction,1928,15.01,82
+404,Face-to-face multi-tasking Internet solution,Author 108,Mystery,1915,15.65,69
+405,Fundamental regional capacity,Author 199,Mystery,1916,7.42,98
+406,De-engineered methodical capacity,Author 168,Fiction,2006,35.79,50
+407,Mandatory executive groupware,Author 338,Romance,1947,42.19,50
+408,Decentralized tertiary customer loyalty,Author 058,Fiction,1946,10.07,2
+409,Innovative directional project,Author 111,Mystery,1941,21.56,49
+410,Team-oriented tangible ability,Author 230,Science Fiction,2005,44.33,42
+411,Profit-focused solution-oriented open system,Author 119,Romance,2012,15.03,83
+412,Profound zero-defect process improvement,Author 298,Biography,1921,9.83,5
+413,Cross-platform grid-enabled capacity,Author 251,Fantasy,1997,10.35,89
+414,Organized directional Internet solution,Author 316,Fiction,1999,22.55,93
+415,Enhanced next generation standardization,Author 423,Fantasy,1976,29.51,18
+416,Expanded maximized portal,Author 473,Science Fiction,2018,49.1,96
+417,Persistent radical neural-net,Author 479,Science Fiction,1945,46.61,48
+418,Proactive client-driven knowledgebase,Author 307,Fantasy,1927,31.88,83
+419,Enterprise-wide multimedia initiative,Author 201,Non-Fiction,1981,9.28,25
+420,Proactive radical application,Author 060,Biography,1907,33.14,35
+421,Exclusive zero administration superstructure,Author 100,Fiction,1901,40.05,58
+422,Grass-roots systematic moderator,Author 192,Fantasy,1919,45.91,39
+423,Implemented systematic leverage,Author 358,Romance,1943,25.63,14
+424,Object-based secondary knowledgebase,Author 138,Mystery,1935,40.5,84
+425,Synergized analyzing solution,Author 451,Non-Fiction,1990,24.23,45
+426,Triple-buffered upward-trending artificial intelligence,Author 281,Biography,2021,32.82,98
+427,Ergonomic zero-defect software,Author 263,Fantasy,1965,18,46
+428,Innovative asymmetric utilization,Author 234,Romance,1966,22.73,66
+429,Cross-platform 24hour artificial intelligence,Author 219,Romance,2002,42.58,95
+430,Quality-focused methodical matrix,Author 243,Mystery,1922,11.9,76
+431,Synergized fresh-thinking monitoring,Author 361,Romance,1965,19.48,31
+432,Horizontal disintermediate alliance,Author 152,Non-Fiction,1951,8.84,55
+433,Configurable 3rdgeneration synergy,Author 155,Fantasy,1944,22.09,81
+434,Monitored value-added focus group,Author 045,Science Fiction,1942,45.58,4
+435,Inverse grid-enabled attitude,Author 462,Fantasy,1939,27.76,10
+436,Sharable heuristic conglomeration,Author 174,Mystery,1916,15.9,54
+437,Customizable directional matrices,Author 447,Fiction,1960,44.29,7
+438,Synchronized mission-critical process improvement,Author 191,Science Fiction,1913,33.39,82
+439,Monitored eco-centric framework,Author 038,Fiction,1970,16,94
+440,Ergonomic disintermediate project,Author 202,Non-Fiction,2000,27.42,68
+441,Streamlined 6thgeneration collaboration,Author 244,Science Fiction,2013,40.72,65
+442,Enhanced grid-enabled budgetary management,Author 008,Non-Fiction,1993,48.48,93
+443,Down-sized radical orchestration,Author 148,Non-Fiction,1987,44.05,89
+444,Open-source radical capability,Author 037,Romance,1907,12.73,26
+445,Advanced reciprocal time-frame,Author 147,Non-Fiction,2007,13.61,71
+446,Open-architected 3rdgeneration budgetary management,Author 200,Science Fiction,1909,34.49,7
+447,Enterprise-wide empowering circuit,Author 286,Mystery,1906,36.25,9
+448,Digitized uniform Internet solution,Author 017,Mystery,1929,6.26,70
+449,Universal homogeneous adapter,Author 382,Romance,1966,40.17,1
+450,Reactive high-level framework,Author 027,Non-Fiction,1935,45.75,18
+451,Re-contextualized logistical throughput,Author 013,Romance,2009,5.63,87
+452,Vision-oriented 5thgeneration analyzer,Author 121,Romance,1909,40.78,5
+453,Optional 6thgeneration task-force,Author 198,Non-Fiction,1996,48.55,65
+454,Stand-alone methodical implementation,Author 039,Biography,1940,9.56,94
+455,Diverse zero tolerance service-desk,Author 453,Romance,1960,27.03,55
+456,User-centric composite projection,Author 146,Romance,1991,20.11,37
+457,Configurable disintermediate extranet,Author 312,Mystery,1953,28.22,2
+458,Cross-group analyzing matrix,Author 269,Fiction,1914,37.28,53
+459,Customizable optimal infrastructure,Author 351,Mystery,2013,35.77,45
+460,Optimized human-resource forecast,Author 299,Romance,1900,35.88,39
+461,Cloned cohesive attitude,Author 095,Science Fiction,1969,9.6,39
+462,Innovative 3rdgeneration database,Author 288,Fantasy,1988,49.23,62
+463,Re-engineered disintermediate definition,Author 296,Fantasy,1911,11.99,36
+464,Function-based human-resource migration,Author 002,Non-Fiction,1998,38.54,12
+465,Organic attitude-oriented support,Author 404,Non-Fiction,1920,24.93,78
+466,Multi-channeled mission-critical initiative,Author 051,Fantasy,2015,37.17,93
+467,Function-based dedicated frame,Author 334,Romance,1979,13.82,96
+468,Organized upward-trending parallelism,Author 452,Fantasy,1987,30.59,83
+469,Automated 5thgeneration customer loyalty,Author 488,Fantasy,1967,23.25,92
+470,Function-based mobile neural-net,Author 082,Fantasy,1915,27.67,40
+471,Cross-platform next generation website,Author 255,Romance,1929,45.38,37
+472,Stand-alone clear-thinking extranet,Author 214,Fiction,1942,28.09,9
+473,Fully-configurable mobile solution,Author 418,Fantasy,1964,30.26,72
+474,Grass-roots static hub,Author 018,Mystery,2010,46.84,98
+475,Stand-alone zero administration emulation,Author 432,Romance,1986,47.76,100
+476,Front-line next generation migration,Author 073,Biography,1907,39.42,37
+477,Distributed cohesive approach,Author 412,Romance,2019,27.71,17
+478,Total logistical parallelism,Author 049,Science Fiction,1913,35.46,53
+479,Balanced grid-enabled architecture,Author 066,Fiction,2009,38.27,60
+480,Adaptive mobile toolset,Author 388,Fiction,1940,38.15,75
+481,Automated transitional hardware,Author 137,Fiction,1980,10.55,77
+482,Pre-emptive transitional contingency,Author 093,Science Fiction,1965,31.96,33
+483,Enterprise-wide analyzing alliance,Author 318,Mystery,1931,14.03,46
+484,User-centric discrete software,Author 081,Non-Fiction,1991,37.51,37
+485,Decentralized content-based access,Author 185,Mystery,1900,23.16,57
+486,Monitored tangible extranet,Author 042,Non-Fiction,2018,19.13,52
+487,Self-enabling actuating monitoring,Author 175,Mystery,1921,39.26,26
+488,Optimized attitude-oriented synergy,Author 344,Non-Fiction,1985,49.15,64
+489,Enhanced system-worthy middleware,Author 063,Science Fiction,1906,34.02,49
+490,Progressive client-server infrastructure,Author 336,Non-Fiction,2019,12.88,40
+491,Pre-emptive intangible adapter,Author 203,Fantasy,1910,14.87,2
+492,Implemented next generation open architecture,Author 493,Science Fiction,1984,44.07,76
+493,User-centric bi-directional application,Author 328,Science Fiction,1956,28.08,89
+494,Triple-buffered dedicated strategy,Author 279,Romance,1901,6.66,59
+495,Horizontal background throughput,Author 094,Fiction,1987,20.31,43
+496,Decentralized radical forecast,Author 395,Science Fiction,1966,43.75,96
+497,Function-based local installation,Author 309,Science Fiction,1919,24.1,33
+498,Secured 24/7 neural-net,Author 327,Non-Fiction,1975,10.88,22
+499,Compatible transitional budgetary management,Author 145,Biography,1905,6.94,64
+500,Vision-oriented zero tolerance initiative,Author 474,Science Fiction,1921,15.94,64

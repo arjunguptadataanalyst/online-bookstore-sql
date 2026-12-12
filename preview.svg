@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description"><title id="title">30 titles need an inventory check</title><desc id="description">The five largest gaps between total copies ordered and listed stock. For book 491, 20 copies were ordered and 2 are listed in stock. The difference is 18 copies.</desc><g font-family="Segoe UI, Arial, sans-serif">
+<rect x="0.00" y="0" width="1200.00" height="720.00" rx="0" fill="#101b14"/>
+<rect x="52.00" y="53" width="8.00" height="10.00" rx="2" fill="#c5ff78"/>
+<rect x="64.00" y="43" width="8.00" height="20.00" rx="2" fill="#c5ff78"/>
+<rect x="76.00" y="33" width="8.00" height="30.00" rx="2" fill="#c5ff78"/>
+<text x="104" y="61" text-anchor="start" font-size="24" font-weight="650" fill="#c5ff78" letter-spacing="1.5">ONLINE BOOKSTORE   /   SQL SERVER</text>
+<text x="1148" y="61" text-anchor="end" font-size="25" font-weight="600" fill="#c0d1c1" letter-spacing="0">Arjun Analyst</text>
+<text x="52" y="138" text-anchor="start" font-size="54" font-weight="700" fill="#f5f7ee" letter-spacing="-1.2">30 titles need an inventory check</text>
+<text x="52" y="188" text-anchor="start" font-size="30" font-weight="500" fill="#c0d1c1" letter-spacing="0">The five largest gaps between orders and listed stock</text>
+<text x="52" y="264" text-anchor="start" font-size="21" font-weight="700" fill="#c0d1c1" letter-spacing="1.4">BOOK ID</text>
+<rect x="243.00" y="245" width="22.00" height="22.00" rx="4" fill="#68dbc2"/>
+<text x="277" y="265" text-anchor="start" font-size="25" font-weight="600" fill="#f5f7ee" letter-spacing="0">In stock</text>
+<rect x="465.00" y="245" width="22.00" height="22.00" rx="4" fill="#c5ff78"/>
+<text x="499" y="265" text-anchor="start" font-size="25" font-weight="600" fill="#f5f7ee" letter-spacing="0">Gap in copies</text>
+<text x="1146" y="264" text-anchor="end" font-size="21" font-weight="700" fill="#c0d1c1" letter-spacing="1.4">ORDERED</text>
+<text x="52" y="328" text-anchor="start" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">#491</text>
+<rect x="243.00" y="296" width="62.00" height="44.00" rx="4" fill="#68dbc2"/>
+<rect x="307.00" y="296" width="576.00" height="44.00" rx="4" fill="#c5ff78"/>
+<text x="275.0" y="327" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">2</text>
+<text x="595.0" y="327" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">18</text>
+<text x="1146" y="329" text-anchor="end" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">20</text>
+<text x="52" y="393" text-anchor="start" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">#307</text>
+<rect x="243.00" y="361" width="222.00" height="44.00" rx="4" fill="#68dbc2"/>
+<rect x="467.00" y="361" width="512.00" height="44.00" rx="4" fill="#c5ff78"/>
+<text x="355.0" y="392" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">7</text>
+<text x="723.0" y="392" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">16</text>
+<text x="1146" y="394" text-anchor="end" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">23</text>
+<text x="52" y="458" text-anchor="start" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">#288</text>
+<rect x="243.00" y="426" width="286.00" height="44.00" rx="4" fill="#68dbc2"/>
+<rect x="531.00" y="426" width="448.00" height="44.00" rx="4" fill="#c5ff78"/>
+<text x="387.0" y="457" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">9</text>
+<text x="755.0" y="457" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">14</text>
+<text x="1146" y="459" text-anchor="end" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">23</text>
+<text x="52" y="523" text-anchor="start" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">#323</text>
+<rect x="243.00" y="491" width="62.00" height="44.00" rx="4" fill="#68dbc2"/>
+<rect x="307.00" y="491" width="448.00" height="44.00" rx="4" fill="#c5ff78"/>
+<text x="275.0" y="522" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">2</text>
+<text x="531.0" y="522" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">14</text>
+<text x="1146" y="524" text-anchor="end" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">16</text>
+<text x="52" y="588" text-anchor="start" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">#110</text>
+<rect x="243.00" y="556" width="62.00" height="44.00" rx="4" fill="#68dbc2"/>
+<rect x="307.00" y="556" width="416.00" height="44.00" rx="4" fill="#c5ff78"/>
+<text x="275.0" y="587" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">2</text>
+<text x="515.0" y="587" text-anchor="middle" font-size="26" font-weight="700" fill="#101b14" letter-spacing="0">13</text>
+<text x="1146" y="589" text-anchor="end" font-size="32" font-weight="650" fill="#f5f7ee" letter-spacing="0">15</text>
+<rect x="52.00" y="628" width="1096.00" height="2.00" rx="0" fill="#375543"/>
+<text x="52" y="680" text-anchor="start" font-size="27" font-weight="500" fill="#c0d1c1" letter-spacing="0">The 30 gaps total 233 copies. Check the stock date and deliveries before reordering.</text>
+</g></svg>
